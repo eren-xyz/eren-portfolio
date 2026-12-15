@@ -215,8 +215,8 @@ body.entered .socials-section {
 }
 
 .location-badge .location-icon {
-    width: 32px;
-    height: 32px;
+    width: 40px;
+    height: 40px;
     transition: filter 0.2s ease, transform 0.2s ease;
     filter: brightness(0) saturate(100%) invert(78%) sepia(6%) saturate(255%) hue-rotate(179deg) brightness(92%) contrast(87%);
 }
